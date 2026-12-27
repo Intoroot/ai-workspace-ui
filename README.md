@@ -1,14 +1,47 @@
-# Intoroot AI Workspace UI
+# AI Workspace UI
 
-A frontend-only AI assistant interface built with React, TypeScript and Tailwind CSS. It has light and dark themes, works on phones, tablets and desktops, and streams simulated answers. There is no backend, API key or database.
+A free, open-source AI assistant interface built with React, TypeScript and Tailwind CSS. It is frontend only: answers are simulated, so there is no backend, API key or database to set up.
 
-![The welcome screen in the dark theme](preview-dark.png)
+![The welcome screen in the dark theme](screenshots/welcome-dark.png)
+
+## Features
+
+- Streaming replies that you can stop, regenerate and compare
+- Formatted text and highlighted code blocks with copy buttons
+- Chat history with search and pinned chats
+- File attachments and a model selector
+- Light and dark themes, four accent colors and three text sizes
+- Layouts for phones, tablets and desktops
+- Keyboard shortcuts
+
+## Screenshots
+
+**A conversation**
+
+![A conversation with a highlighted SQL code block](screenshots/chat-dark.png)
+
+**Light theme**
+
+![The welcome screen in the light theme](screenshots/welcome-light.png)
+
+**Settings**
+
+![The settings panel with theme, accent color and text size](screenshots/settings-dark.png)
+
+**On a phone**
+
+<p>
+  <img src="screenshots/mobile-welcome.png" width="260" alt="The welcome screen on a phone" />
+  <img src="screenshots/mobile-chat.png" width="260" alt="A conversation on a phone" />
+</p>
 
 ## Run it
 
 You need Node.js 20.19 or later, or 22.12 or later.
 
 ```bash
+git clone https://github.com/Intoroot/ai-workspace-ui.git
+cd ai-workspace-ui
 npm install
 npm run dev
 ```

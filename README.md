@@ -2,6 +2,8 @@
 
 A free, open-source AI assistant interface built with React, TypeScript and Tailwind CSS. It is frontend only: answers are simulated, so there is no backend, API key or database to set up.
 
+**[Try the live demo](https://ai-workspace-ui.demo-intoroot.workers.dev)**
+
 ![The welcome screen in the dark theme](screenshots/welcome-dark.png)
 
 ## Features
